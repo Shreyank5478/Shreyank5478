@@ -1,23 +1,25 @@
 # Hi, I’m Shreyank 👋
 
-I’m a final-year Computer Science and Design student at SVIT, Vasad, graduating in 2027.
+I’m in my final year of Computer Science and Design at SVIT, Vasad. I graduate in 2027 and I’m looking for an internship or a junior role in software development, machine learning, testing or automation.
 
-One of my projects started with a question I had at college. If I report that the Wi-Fi in my classroom isn’t working, how do I know if anyone’s looking into it?
+[My portfolio](https://shreyank-parmar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shreyank7836/)
 
-That’s why I built [Smart Campus](https://github.com/Shreyank5478/Smart-Campus-Service-Management). Students can follow a request from the moment they report it to the day it’s fixed. I used React, TypeScript and Firebase so students and technicians can see updates as they happen. [Open the app](https://campus-fdb87.web.app/)
+## Three projects I’d like to show you
 
-## Two other projects I’d like to show you
+### [ISL Connect](https://github.com/ISL-Connect/isl-gesture-recognition) · [Try it](https://sign-language-learner-de.web.app/)
 
-**[Developer Snippet Vault](https://github.com/Shreyank5478/developer-snippet-vault)** · [Try it in your browser](https://developer-snippet-vault.onrender.com/app)
+How do you practise a sign if you have to keep switching between a reference chart and your webcam? On our team’s Indian Sign Language project, I worked on the React and TypeScript frontend. We put the chart next to the camera so you can see both at once. I also built Challenge Mode, practice streaks and achievements.
 
-The first version forgot every saved command whenever I restarted the server. That got me working with SQLite, then PostgreSQL. I added a command-line tool, API keys and automated tests for the Flask API. Now I can save a command in the browser and pull it up in the terminal.
+[See my frontend work](https://github.com/ISL-Connect/isl-gesture-recognition/commit/316ff39352c391a0a55fea12db80b74dc10d844d)
 
-**[ISL Connect](https://github.com/ISL-Connect/isl-gesture-recognition)** · [Explore the app](https://sign-language-learner-de.web.app/)
+### [Developer Snippet Vault](https://github.com/Shreyank5478/developer-snippet-vault) · [Open the web app](https://developer-snippet-vault.onrender.com/app)
 
-My team and I worked on recognizing Indian Sign Language letters and numbers through a webcam. One challenge was keeping the prediction steady between frames. We used MediaPipe to track hand movements and smoothed the model’s predictions so the displayed result wouldn’t jump around as much.
+The first version forgot every command I saved as soon as I restarted the server. I added SQLite for local use and PostgreSQL for deployment. Now I can save a command in the browser and pull it up in the terminal through the same Flask API.
 
-## What I’m looking for
+[One test I wrote](https://github.com/Shreyank5478/developer-snippet-vault/blob/main/tests/test_app.py#L137-L155) checks what happens when a second user tries to read or delete someone else’s snippets.
 
-I’m open to internships and entry-level roles in software development, machine learning, testing and automation. I’d love to work with people who’ll review my code and explain how they’d approach the same problem.
+### [Smart Campus](https://github.com/Shreyank5478/Smart-Campus-Service-Management) · [Open the app](https://campus-fdb87.web.app/)
 
-[Portfolio and project walkthroughs](https://shreyank-parmar.vercel.app/) · [Connect on LinkedIn](https://www.linkedin.com/in/shreyank7836/)
+At college, I could report a broken projector, but how would I know if anyone had picked up the request? I built a web app so students can follow a repair from the first report to the fix.
+
+One bug had me seeing double. React added the new ticket to the list, then Firestore sent the same ticket back. [I removed the extra update](https://github.com/Shreyank5478/Smart-Campus-Service-Management/commit/2b7086f9f39dc84d4e390ca8103b7c96a866732b) and let the Firestore listener handle the list.
