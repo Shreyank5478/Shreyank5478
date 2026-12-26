@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="320" viewBox="0 0 1280 320">
+<title>Shreyank Parmar — Software development, testing and networks</title>
+<defs><linearGradient id="bg"><stop stop-color="#0b172a"/><stop offset="1" stop-color="#123a4a"/></linearGradient><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#87e9d4" opacity=".22"/></pattern></defs>
+<rect width="1280" height="320" rx="18" fill="url(#bg)"/>
+<rect x="745" width="535" height="320" fill="url(#dots)"/>
+<g font-family="Arial,Helvetica,sans-serif"><text x="67" y="85" font-size="20" font-weight="bold" letter-spacing="4" fill="#69e6c7">COMPUTER SCIENCE &amp; DESIGN</text>
+<text x="62" y="179" font-size="82" font-weight="bold" letter-spacing="-3" fill="#f6faff">Shreyank Parmar</text>
+<text x="67" y="242" font-size="30" fill="#c4d8e7">Software development  ·  Testing  ·  Networks</text></g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M 796 200 C 920 200 918 46 1026 46 S 1139 221 1290 157" stroke="#78f5ce" stroke-width="3" opacity="1"/>
+<path d="M 796 208 C 920 208 918 53 1026 53 S 1139 227 1290 163" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 216 C 920 216 918 60 1026 60 S 1139 233 1290 169" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 224 C 920 224 918 67 1026 67 S 1139 239 1290 175" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 232 C 920 232 918 74 1026 74 S 1139 245 1290 181" stroke="#78f5ce" stroke-width="3" opacity="1"/>
+<path d="M 796 240 C 920 240 918 81 1026 81 S 1139 251 1290 187" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 248 C 920 248 918 88 1026 88 S 1139 257 1290 193" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 256 C 920 256 918 95 1026 95 S 1139 263 1290 199" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 264 C 920 264 918 102 1026 102 S 1139 269 1290 205" stroke="#78f5ce" stroke-width="3" opacity="1"/>
+<path d="M 796 272 C 920 272 918 109 1026 109 S 1139 275 1290 211" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 280 C 920 280 918 116 1026 116 S 1139 281 1290 217" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 288 C 920 288 918 123 1026 123 S 1139 287 1290 223" stroke="#48b9c6" stroke-width="1.5" opacity="0.62"/>
+<path d="M 796 296 C 920 296 918 130 1026 130 S 1139 293 1290 229" stroke="#78f5ce" stroke-width="3" opacity="1"/></g>
+<circle cx="1026" cy="46" r="5" fill="#0f2737" stroke="#9af9dc" stroke-width="2.5"/><circle cx="796" cy="200" r="4" fill="#82ffdb"/><circle cx="1026" cy="74" r="5" fill="#0f2737" stroke="#9af9dc" stroke-width="2.5"/><circle cx="796" cy="232" r="4" fill="#82ffdb"/><circle cx="1026" cy="102" r="5" fill="#0f2737" stroke="#9af9dc" stroke-width="2.5"/><circle cx="796" cy="264" r="4" fill="#82ffdb"/><circle cx="1026" cy="130" r="5" fill="#0f2737" stroke="#9af9dc" stroke-width="2.5"/><circle cx="796" cy="296" r="4" fill="#82ffdb"/></svg>
