@@ -12,13 +12,13 @@ I’m studying Computer Science and Design at **SVIT Vasad** (2027). I’m looki
 
 I built a browser app and a command-line tool that share a Flask API. I can save a command in my browser, edit it from the terminal and keep the same snippet ID.
 
-The project has **25 automated tests**. One checks that a second account can’t overwrite a snippet, then reads it back as the owner to confirm the original code is intact.
+The project has **25 API and CLI tests** plus [six Playwright browser tests](https://github.com/Shreyank5478/developer-snippet-vault/tree/main/qa) covering edits, account switching, mobile rendering and more. One checks that a second account can’t overwrite a snippet, then reads it back as the owner to confirm the original code is intact.
 
 [Update endpoint](https://github.com/Shreyank5478/developer-snippet-vault/blob/main/app.py#L284-L307) · [Account isolation test](https://github.com/Shreyank5478/developer-snippet-vault/blob/main/tests/test_app.py#L262-L275) · [CLI](https://github.com/Shreyank5478/developer-snippet-vault/blob/main/cli.py#L104-L117)
 
 ### [LinkWatch](https://github.com/Shreyank5478/LinkWatch) · [Watch the demo](https://github.com/Shreyank5478/LinkWatch/blob/main/docs/demo.gif)
 
-A failed DNS lookup and a server returning HTTP 503 can both look like a website that won’t open. LinkWatch separates those cases and records DNS and HTTPS timings in a local HTML report and CSV.
+A failed DNS lookup and a server returning HTTP 503 can both look like a website that won’t open. LinkWatch separates those cases and records DNS and HTTPS timings in a local HTML report and CSV. The [live dashboard](https://github.com/Shreyank5478/LinkWatch#live-dashboard) charts the last 120 samples and shows the median time for successful requests.
 
 [Measurement code](https://github.com/Shreyank5478/LinkWatch/blob/main/linkwatch.py) · [Seven offline tests](https://github.com/Shreyank5478/LinkWatch/blob/main/test_linkwatch.py)
 
