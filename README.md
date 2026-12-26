@@ -22,7 +22,7 @@ On this team project, I worked on hand tracking, model training, the Flask API a
 
 I built this on my own to save commands I wanted to reuse. The first version forgot everything when I restarted the server. Now I can save a command in the browser and pull it up in my terminal later.
 
-I wrote 22 tests for the API and command-line tool. [This one](https://github.com/Shreyank5478/developer-snippet-vault/blob/main/tests/test_app.py#L137-L155) checks that a second user can’t see or delete the first user’s snippets.
+The project has 25 tests for the API and command-line tool. [This one](https://github.com/Shreyank5478/developer-snippet-vault/blob/main/tests/test_app.py#L137-L155) checks that a second user can’t see or delete the first user’s snippets.
 
 ## [Smart Campus](https://github.com/Shreyank5478/Smart-Campus-Service-Management) · [Open the app](https://campus-fdb87.web.app/)
 
