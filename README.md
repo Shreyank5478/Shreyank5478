@@ -1,10 +1,10 @@
 ![Shreyank Parmar · Software development, testing and networks](assets/banner.svg)
 
-I’m Shreyank, a final-year Computer Science and Design student at **SVIT Vasad** (2027). I’m looking for an **on-site internship of three months or more**, preferably in Vadodara.
+I’m Shreyank, a Computer Science and Design student at **SVIT Vasad** (2027). I build web apps with Python and TypeScript, write automated tests and explore how networks work.
 
-I like building small web apps and testing what happens when someone changes their mind, switches accounts or reloads a page. Computer Networks was one of my favourite subjects. I’m learning how to read DNS and HTTPS timings and how to write browser tests with Playwright.
+I like figuring out why software behaves differently from what I expect. In Smart Campus, one repair request appeared twice. I built LinkWatch to answer a different question. When a page won’t load, did the DNS lookup fail or did the server return an error?
 
-[Portfolio and project walkthroughs](https://shreyank-parmar.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/shreyank7836/)
+[Personal portfolio](https://shreyank-parmar.vercel.app/) · [Design studies](https://shreyank-parmar.vercel.app/#design) · [LinkedIn](https://www.linkedin.com/in/shreyank7836/)
 
 ## Selected projects
 
